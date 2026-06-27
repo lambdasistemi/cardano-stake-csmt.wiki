@@ -1,1 +1,3 @@
-Welcome to the cardano-stake-csmt wiki!
+# cardano-stake-csmt
+
+See the sidebar for logbooks.
